@@ -1,9 +1,0 @@
-bin/
-obj/
-*.user
-# 不要提交第三方二进制
-*.apk
-*.so
-StArray.ModManager*.dll
-ImGui.NET.dll
-OpenTK*.dll
