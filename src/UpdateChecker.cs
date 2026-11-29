@@ -17,7 +17,7 @@ public static class UpdateChecker
     private const string Tag = "LevelLoader.Update";
 
     // ★ 改成你自己的仓库
-    private const string RepoApi = "https://api.github.com/repos/OWNER/REPO/releases/latest";
+    private const string RepoApi = "https://api.github.com/repos/LittleDCE/ADOFAI-LevelLoader/releases/latest";
 
     private const string PackageEntry = "LevelLoader/LevelLoader.dll";
     private static readonly HttpClient Http = CreateClient();
